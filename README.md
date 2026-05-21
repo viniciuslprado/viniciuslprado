@@ -2,129 +2,184 @@
 
 # Vinicius Prado
 
-### Desenvolvedor Full Stack em formação | Foco atual em QA / Quality Assurance
+### Desenvolvedor Full Stack em formação com foco atual em QA / Quality Assurance
 
-Desenvolvedor Full Stack em formação, com experiência em React, TypeScript, Node.js, Firebase e Flutter.
+<p>
+  <img src="https://img.shields.io/badge/QA-Quality%20Assurance-22C55E?style=for-the-badge" alt="QA Quality Assurance" />
+  <img src="https://img.shields.io/badge/Full%20Stack-Em%20formacao-2563EB?style=for-the-badge" alt="Full Stack em formação" />
+  <img src="https://img.shields.io/badge/Software-Qualidade%20e%20Usabilidade-7C3AED?style=for-the-badge" alt="Qualidade e usabilidade" />
+</p>
 
-Atualmente, tenho interesse especial pela área de **QA / Quality Assurance**, com foco em testes, validação de funcionalidades, usabilidade, organização de fluxos e qualidade de software.
+<p>
+  Desenvolvedor em formação, com experiência prática em aplicações web e mobile usando
+  <strong>React</strong>, <strong>TypeScript</strong>, <strong>Node.js</strong>,
+  <strong>Firebase</strong> e <strong>Flutter</strong>.
+</p>
 
-Meu GitHub reúne projetos de estudo, aplicações web e mobile, integrações com APIs, Firebase, autenticação, interfaces responsivas e soluções práticas desenvolvidas durante minha formação.
+<p>
+  Atualmente direciono minha carreira para <strong>QA / Quality Assurance</strong>,
+  com foco em testes, validação de funcionalidades, análise de usabilidade,
+  organização de fluxos e qualidade de software.
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-viniciuslprado-111827?style=for-the-badge&logo=github)](https://github.com/viniciuslprado)
+<p>
+  <a href="https://github.com/viniciuslprado">
+    <img src="https://img.shields.io/badge/GitHub-viniciuslprado-111827?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 🎯 Momento atual
+## 01. Perfil profissional
 
 <table>
   <tr>
-    <td><strong>Perfil</strong></td>
-    <td>Desenvolvedor Full Stack em formação</td>
-  </tr>
-  <tr>
-    <td><strong>Direção</strong></td>
-    <td>QA, testes, validação de interfaces, usabilidade e qualidade de software</td>
-  </tr>
-  <tr>
-    <td><strong>Base técnica</strong></td>
-    <td>React, TypeScript, Node.js, Firebase, Flutter e APIs</td>
-  </tr>
-  <tr>
-    <td><strong>Interesse</strong></td>
-    <td>Construir, testar, validar e melhorar aplicações com atenção ao usuário</td>
+    <td width="33%">
+      <strong>Desenvolvimento</strong>
+      <br />
+      Aplicações web e mobile com interfaces responsivas, autenticação, integrações com APIs e persistência de dados.
+    </td>
+    <td width="33%">
+      <strong>Qualidade</strong>
+      <br />
+      Interesse em QA, validação de fluxos, análise de bugs, critérios de aceite, usabilidade e comportamento esperado.
+    </td>
+    <td width="33%">
+      <strong>Produto</strong>
+      <br />
+      Olhar para experiência do usuário, organização de jornadas, clareza visual e entrega de soluções práticas.
+    </td>
   </tr>
 </table>
 
 ---
 
-## 🧪 QA & Qualidade
+## 02. Foco em QA
 
-Meu foco atual é evoluir na área de qualidade de software, usando minha base em desenvolvimento para entender melhor fluxos, requisitos, cenários de uso e possíveis pontos de falha.
+Minha base em desenvolvimento me ajuda a analisar aplicações com olhar técnico e atenção ao usuário. Quero evoluir cada vez mais em qualidade de software, combinando testes, organização e validação de funcionalidades.
 
-- Validação de funcionalidades e comportamento esperado.
-- Testes manuais exploratórios e análise de fluxos.
-- Revisão de interfaces, responsividade e usabilidade.
-- Organização de cenários, evidências e critérios de aceite.
-- Olhar técnico para bugs, integrações, autenticação, estados de tela e APIs.
+<table>
+  <tr>
+    <td><strong>Testes manuais</strong></td>
+    <td>Exploração de fluxos, identificação de inconsistências e validação do comportamento esperado.</td>
+  </tr>
+  <tr>
+    <td><strong>Usabilidade</strong></td>
+    <td>Análise de interfaces, responsividade, clareza de navegação e experiência do usuário.</td>
+  </tr>
+  <tr>
+    <td><strong>Documentação</strong></td>
+    <td>Organização de cenários, evidências, melhorias, bugs e critérios de aceite.</td>
+  </tr>
+  <tr>
+    <td><strong>Visão técnica</strong></td>
+    <td>Entendimento de APIs, autenticação, estados de tela, banco de dados e integrações.</td>
+  </tr>
+</table>
 
 ---
 
-## ⚙️ Stack principal
+## 03. Tecnologias
 
 <div align="center">
 
-### Desenvolvimento
+**Front-end e mobile**
 
+![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FACC15?style=for-the-badge&logo=javascript&logoColor=111827)
-![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)
 ![Vite](https://img.shields.io/badge/Vite-7C3AED?style=for-the-badge&logo=vite&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-0284C7?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0EA5E9?style=for-the-badge&logo=dart&logoColor=white)
+
+**Back-end, dados e ferramentas**
+
 ![Node.js](https://img.shields.io/badge/Node.js-16A34A?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=white)
-
-### Dados, mobile e ferramentas
-
 ![Firebase](https://img.shields.io/badge/Firebase-F59E0B?style=for-the-badge&logo=firebase&logoColor=111827)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D4ED8?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-334155?style=for-the-badge&logo=prisma&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-0284C7?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0EA5E9?style=for-the-badge&logo=dart&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-EF4444?style=for-the-badge&logo=git&logoColor=white)
 
-### Qualidade
+**Qualidade de software**
 
-![QA](https://img.shields.io/badge/QA-Quality_Assurance-22C55E?style=for-the-badge)
-![Testing](https://img.shields.io/badge/Testes-Validacao-7C3AED?style=for-the-badge)
-![Usability](https://img.shields.io/badge/Usabilidade-Interface-2563EB?style=for-the-badge)
-![Bugs](https://img.shields.io/badge/Bugs-Analise_e_evidencias-111827?style=for-the-badge)
+![QA](https://img.shields.io/badge/QA-Quality%20Assurance-22C55E?style=for-the-badge)
+![Testes](https://img.shields.io/badge/Testes-Validacao-7C3AED?style=for-the-badge)
+![Usabilidade](https://img.shields.io/badge/Usabilidade-Interfaces-2563EB?style=for-the-badge)
+![Bugs](https://img.shields.io/badge/Bugs-Analise%20e%20evidencias-111827?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🚀 Projetos em destaque
+## 04. Projetos selecionados
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>Smartplate</h3>
-      <p>Aplicação web para controle de despensa, lista de compras e sugestões de receitas com base nos ingredientes disponíveis.</p>
-      <p><strong>Stack:</strong> React 19, Expo Router, TypeScript, Firebase Auth, Firestore, Firebase Functions e Express.</p>
-      <p><strong>Destaques:</strong> autenticação, alertas de vencimento, favoritos, catálogo de receitas e deploy em produção.</p>
       <p>
-        <a href="https://github.com/viniciuslprado/Smartplate">Repositório</a> |
-        <a href="https://smartplate-five.vercel.app">Deploy</a>
+        Aplicação web para controle de despensa, lista de compras e sugestões de receitas.
+      </p>
+      <p>
+        <strong>Stack:</strong> React, Expo Router, TypeScript, Firebase Auth, Firestore, Firebase Functions e Express.
+      </p>
+      <p>
+        <strong>Pontos de qualidade:</strong> autenticação, alertas de vencimento, estados de tela, favoritos e fluxo completo de usuário.
+      </p>
+      <p>
+        <a href="https://github.com/viniciuslprado/Smartplate"><strong>Repositório</strong></a>
+        ·
+        <a href="https://smartplate-five.vercel.app"><strong>Deploy</strong></a>
       </p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>Incluse</h3>
-      <p>Plataforma full stack para inclusão de pessoas com deficiência no mercado de trabalho, conectando candidatos e empresas.</p>
-      <p><strong>Stack:</strong> React, Vite, Node.js, TypeScript, PostgreSQL e Prisma.</p>
-      <p><strong>Destaques:</strong> API REST, autenticação, envio de e-mails, usuários, vagas, candidaturas e empresas.</p>
       <p>
-        <a href="https://github.com/viniciuslprado/Incluse">Repositório</a>
+        Plataforma full stack para inclusão de pessoas com deficiência no mercado de trabalho.
+      </p>
+      <p>
+        <strong>Stack:</strong> React, Vite, Node.js, TypeScript, PostgreSQL e Prisma.
+      </p>
+      <p>
+        <strong>Pontos de qualidade:</strong> cadastro, autenticação, vagas, candidaturas, perfis e regras de negócio.
+      </p>
+      <p>
+        <a href="https://github.com/viniciuslprado/Incluse"><strong>Repositório</strong></a>
       </p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>LaughBox</h3>
-      <p>Aplicativo mobile em Flutter para buscar piadas aleatórias, traduzir conteúdo para pt-BR e salvar favoritas no Firebase.</p>
-      <p><strong>Stack:</strong> Flutter, Dart, Firebase Core, Cloud Firestore e HTTP.</p>
-      <p><strong>Destaques:</strong> consumo de API pública, tradução, favoritos em tempo real e estados de carregamento.</p>
       <p>
-        <a href="https://github.com/viniciuslprado/piada-mobile">Repositório</a>
+        Aplicativo mobile para buscar piadas aleatórias, traduzir para pt-BR e salvar favoritas.
+      </p>
+      <p>
+        <strong>Stack:</strong> Flutter, Dart, Firebase, Cloud Firestore e HTTP.
+      </p>
+      <p>
+        <strong>Pontos de qualidade:</strong> consumo de API, tradução, favoritos, carregamento, erro e lista vazia.
+      </p>
+      <p>
+        <a href="https://github.com/viniciuslprado/piada-mobile"><strong>Repositório</strong></a>
       </p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>Hackathon Uni-FACEF 2025</h3>
-      <p>Projeto em TypeScript desenvolvido em contexto de hackathon, com foco em entregar solução prática em curto prazo.</p>
-      <p><strong>Stack:</strong> TypeScript, JavaScript, CSS e HTML.</p>
-      <p><strong>Destaques:</strong> prototipação, colaboração, organização de fluxo e entrega rápida.</p>
       <p>
-        <a href="https://github.com/viniciuslprado/Hackathon-UniFacef2025">Repositório</a>
+        Projeto em TypeScript desenvolvido em contexto de hackathon, com foco em solução prática e entrega rápida.
+      </p>
+      <p>
+        <strong>Stack:</strong> TypeScript, JavaScript, CSS e HTML.
+      </p>
+      <p>
+        <strong>Pontos de qualidade:</strong> prototipação, organização de fluxo, colaboração e validação de solução.
+      </p>
+      <p>
+        <a href="https://github.com/viniciuslprado/Hackathon-UniFacef2025"><strong>Repositório</strong></a>
       </p>
     </td>
   </tr>
@@ -132,34 +187,58 @@ Meu foco atual é evoluir na área de qualidade de software, usando minha base e
 
 ---
 
-## 📌 Outros repositórios
+## 05. Outros projetos
 
-- [Rick's Agenda](https://github.com/viniciuslprado/Rick-s-Agenda) - aplicação em TypeScript para organização/agenda.
-- [Blog Pessoal React](https://github.com/viniciuslprado/trilha-react-blog-pessoal) - projeto React com componentes, rotas e consumo de dados.
-- [Tela de Cadastro](https://github.com/viniciuslprado/Tela-de-Cadastro) - interface em JavaScript com foco em formulário e fluxo de cadastro.
-- [Estrutura de Dados](https://github.com/viniciuslprado/Estr-dados) - exercícios e implementações em JavaScript.
-- [Paradigmas de Programação](https://github.com/viniciuslprado/paradigmasprogramacao) - estudos em Java.
-- [Go Project DIO](https://github.com/viniciuslprado/go-project-dio) - estudos e prática com Go.
-- [Jogo Confronto de Esgoto](https://github.com/viniciuslprado/Jogo_Confronto_de_esgoto) - jogo criado no Construct 3.
+<table>
+  <tr>
+    <td><a href="https://github.com/viniciuslprado/Rick-s-Agenda"><strong>Rick's Agenda</strong></a></td>
+    <td>Aplicação em TypeScript para organização e agenda.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/viniciuslprado/trilha-react-blog-pessoal"><strong>Blog Pessoal React</strong></a></td>
+    <td>Projeto React com componentes, rotas e consumo de dados.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/viniciuslprado/Tela-de-Cadastro"><strong>Tela de Cadastro</strong></a></td>
+    <td>Interface em JavaScript com foco em formulário e fluxo de cadastro.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/viniciuslprado/Estr-dados"><strong>Estrutura de Dados</strong></a></td>
+    <td>Exercícios e implementações em JavaScript.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/viniciuslprado/paradigmasprogramacao"><strong>Paradigmas de Programação</strong></a></td>
+    <td>Estudos em Java.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/viniciuslprado/go-project-dio"><strong>Go Project DIO</strong></a></td>
+    <td>Estudos e prática com Go.</td>
+  </tr>
+</table>
 
 ---
 
-## ✅ O que busco desenvolver
+## 06. O que estou buscando desenvolver
 
-- Criar aplicações funcionais e bem organizadas.
-- Testar fluxos com atenção a detalhes e comportamento do usuário.
-- Identificar bugs, inconsistências visuais e falhas de usabilidade.
-- Documentar cenários, evidências e melhorias.
-- Unir visão de desenvolvimento com pensamento de qualidade.
+- Pensamento analítico para encontrar falhas, inconsistências e oportunidades de melhoria.
+- Capacidade de validar fluxos completos, do front-end às integrações.
+- Escrita de cenários, evidências e critérios claros de aceite.
+- Visão de produto para avaliar usabilidade, acessibilidade básica e experiência do usuário.
+- Base técnica sólida para conversar bem com times de desenvolvimento.
 
 ---
 
 <div align="center">
 
-### Vamos conectar desenvolvimento e qualidade?
+### Desenvolvimento com olhar de qualidade
 
-Meu objetivo é continuar evoluindo como desenvolvedor, mas com um olhar cada vez mais forte para QA, testes, usabilidade e entrega de software confiável.
+<p>
+  Meu objetivo é continuar evoluindo como desenvolvedor, direcionando minha carreira para QA,
+  testes, usabilidade e entrega de software mais confiável.
+</p>
 
-[![Ver repositórios](https://img.shields.io/badge/Ver_repositorios-111827?style=for-the-badge&logo=github)](https://github.com/viniciuslprado?tab=repositories)
+<a href="https://github.com/viniciuslprado?tab=repositories">
+  <img src="https://img.shields.io/badge/Ver%20repositórios-111827?style=for-the-badge&logo=github" alt="Ver repositórios" />
+</a>
 
 </div>
