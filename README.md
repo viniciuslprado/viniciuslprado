@@ -2,12 +2,11 @@
 
 # Vinicius Prado
 
-### Desenvolvedor Full Stack em formação com foco atual em QA / Quality Assurance
+### Desenvolvedor em formação com foco atual em QA / Quality Assurance
 
 <p>
-  <img src="https://img.shields.io/badge/QA-Quality%20Assurance-22C55E?style=for-the-badge" alt="QA Quality Assurance" />
-  <img src="https://img.shields.io/badge/Full%20Stack-Em%20formacao-2563EB?style=for-the-badge" alt="Full Stack em formação" />
-  <img src="https://img.shields.io/badge/Software-Qualidade%20e%20Usabilidade-7C3AED?style=for-the-badge" alt="Qualidade e usabilidade" />
+  <img src="https://img.shields.io/badge/Validação-Fluxos%20e%20interfaces-2563EB?style=for-the-badge" alt="Validação de fluxos e interfaces" />
+  <img src="https://img.shields.io/badge/Projetos-Tecnologia%20e%20experimentos-7C3AED?style=for-the-badge" alt="Projetos, tecnologia e experimentos" />
 </p>
 
 <p>
@@ -19,12 +18,21 @@
 <p>
   Atualmente direciono minha carreira para <strong>QA / Quality Assurance</strong>,
   com foco em testes, validação de funcionalidades, análise de usabilidade,
-  organização de fluxos e qualidade de software.
+  organização de fluxos e melhoria de aplicações.
+</p>
+
+<p>
+  Além de desenvolvimento, também gosto de explorar ideias, estudos e projetos que nem sempre
+  se encaixam em uma única área. Vale olhar meus repositórios como um registro da minha evolução,
+  curiosidade e prática.
 </p>
 
 <p>
   <a href="https://github.com/viniciuslprado">
     <img src="https://img.shields.io/badge/GitHub-viniciuslprado-111827?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://br.linkedin.com/in/viniciuslprado">
+    <img src="https://img.shields.io/badge/LinkedIn-viniciuslprado-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
@@ -44,12 +52,12 @@
     <td width="33%">
       <strong>Qualidade</strong>
       <br />
-      Interesse em QA, validação de fluxos, análise de bugs, critérios de aceite, usabilidade e comportamento esperado.
+      Interesse em QA, validação de fluxos, critérios de aceite, experiência de uso e comportamento esperado.
     </td>
     <td width="33%">
       <strong>Produto</strong>
       <br />
-      Olhar para experiência do usuário, organização de jornadas, clareza visual e entrega de soluções práticas.
+      Olhar para experiência do usuário, organização de jornadas, clareza visual e projetos práticos, inclusive fora do desenvolvimento tradicional.
     </td>
   </tr>
 </table>
@@ -58,7 +66,7 @@
 
 ## 02. Foco em QA
 
-Minha base em desenvolvimento me ajuda a analisar aplicações com olhar técnico e atenção ao usuário. Quero evoluir cada vez mais em qualidade de software, combinando testes, organização e validação de funcionalidades.
+Minha base em desenvolvimento me ajuda a analisar aplicações com olhar técnico e atenção ao usuário. Quero evoluir cada vez mais em QA, combinando testes, organização e validação de funcionalidades.
 
 <table>
   <tr>
@@ -102,13 +110,6 @@ Minha base em desenvolvimento me ajuda a analisar aplicações com olhar técnic
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D4ED8?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-334155?style=for-the-badge&logo=prisma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-EF4444?style=for-the-badge&logo=git&logoColor=white)
-
-**Qualidade de software**
-
-![QA](https://img.shields.io/badge/QA-Quality%20Assurance-22C55E?style=for-the-badge)
-![Testes](https://img.shields.io/badge/Testes-Validacao-7C3AED?style=for-the-badge)
-![Usabilidade](https://img.shields.io/badge/Usabilidade-Interfaces-2563EB?style=for-the-badge)
-![Bugs](https://img.shields.io/badge/Bugs-Analise%20e%20evidencias-111827?style=for-the-badge)
 
 </div>
 
@@ -189,6 +190,8 @@ Minha base em desenvolvimento me ajuda a analisar aplicações com olhar técnic
 
 ## 05. Outros projetos
 
+Também deixo por aqui estudos, experimentos e ideias que mostram minha evolução. Nem tudo precisa ser um produto final ou um projeto puramente de desenvolvimento: alguns repositórios registram prática, aprendizado e exploração de temas diferentes.
+
 <table>
   <tr>
     <td><a href="https://github.com/viniciuslprado/Rick-s-Agenda"><strong>Rick's Agenda</strong></a></td>
@@ -234,11 +237,14 @@ Minha base em desenvolvimento me ajuda a analisar aplicações com olhar técnic
 
 <p>
   Meu objetivo é continuar evoluindo como desenvolvedor, direcionando minha carreira para QA,
-  testes, usabilidade e entrega de software mais confiável.
+  validação de interfaces e entrega de aplicações mais confiáveis.
 </p>
 
 <a href="https://github.com/viniciuslprado?tab=repositories">
   <img src="https://img.shields.io/badge/Ver%20repositórios-111827?style=for-the-badge&logo=github" alt="Ver repositórios" />
+</a>
+<a href="https://br.linkedin.com/in/viniciuslprado">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 </div>
